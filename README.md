@@ -1,4 +1,4 @@
-# Carlos Crispín Montes
+# Carlos Alberto Crispín Montes
 
 **Pasante de Matemáticas · Facultad de Ciencias, UNAM**\
 Estadística aplicada, simulación estocástica y análisis de datos en R.
