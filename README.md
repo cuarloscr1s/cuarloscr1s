@@ -37,7 +37,7 @@ Busco mi primer puesto como **analista de datos jr. o becario en ciencia de dato
 
 ## Contacto
 
-- LinkedIn: [Carlos Crispín Montes](https://www.linkedin.com/in/carlos-crispín-montes/)
+- LinkedIn: [Carlos Crispín Montes](https://www.linkedin.com/in/carlos-crispin-montes/)
 - Correo: ccrispinmontes@gmail.com
 
 **Idiomas:** español y zapoteco (nativos), inglés B2
