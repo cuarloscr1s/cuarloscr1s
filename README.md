@@ -5,9 +5,6 @@ Estadística aplicada, simulación estocástica y análisis de datos en R.
 
 Busco mi primer puesto como **analista de datos jr. o becario en ciencia de datos** (CDMX o remoto).
 
-<!-- Cuando empieces tu proyecto de fútbol, quita estas marcas de comentario:
-**Ahora mismo:** analizando datos abiertos de fútbol de StatsBomb en R.
--->
 
 ## Qué sé hacer
 
