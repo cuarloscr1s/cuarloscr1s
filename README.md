@@ -3,7 +3,7 @@
 **Pasante de Matemáticas · Facultad de Ciencias, UNAM**\
 Estadística aplicada, simulación estocástica y análisis de datos en R.
 
-Busco mi primer puesto como **analista de datos jr. o becario en ciencia de datos** (CDMX o remoto). Me interesa especialmente el **análisis deportivo**, sobre todo en fútbol.
+Busco mi primer puesto como **analista de datos jr. o becario en ciencia de datos** (CDMX o remoto).
 
 <!-- Cuando empieces tu proyecto de fútbol, quita estas marcas de comentario:
 **Ahora mismo:** analizando datos abiertos de fútbol de StatsBomb en R.
@@ -43,4 +43,4 @@ Busco mi primer puesto como **analista de datos jr. o becario en ciencia de dato
 - LinkedIn: [Carlos Crispín Montes](https://www.linkedin.com/in/carlos-crispín-montes/)
 - Correo: ccrispinmontes@gmail.com
 
-**Idiomas:** español y zapoteco (nativos), inglés intermedio (lectura técnica)
+**Idiomas:** español y zapoteco (nativos), inglés B2
