@@ -23,17 +23,14 @@ Busco mi primer puesto como **analista de datos jr. o becario en ciencia de dato
 - **[Modelo CIR: simulación e inferencia](https://github.com/cuarloscr1s/modelo-cir)**\
   Simulación del modelo de tasas de interés Cox-Ingersoll-Ross y estimación de sus parámetros; aplicación a la serie de la tasa de eurodólares. Proyecto en equipo. · `R`
 
-- **[Supervivencia: recurrencia de cáncer de vejiga](https://github.com/cuarloscr1s/supervivencia-cancer-vejiga)**\
-  Modelo log-normal para los tiempos entre recurrencias (datos de Kaggle), con estimadores de máxima verosimilitud e intervalos de confianza. Proyecto en equipo. · `R` `flexsurv` `survminer`
+- **[Series de tiempo: desempleo en EE.UU.](https://github.com/cuarloscr1s/series-tiempo-desempleo)**\
+  Modelo SARIMA para la tasa de desempleo mensual (1990–2019): identificación con ACF, PACF y periodograma, diagnóstico de residuales y pronóstico de 2019 fuera de muestra frente a `auto.arima()` y ETS. · `R` `forecast`
 
 - **[PCA: cereales y estudiantes](https://github.com/cuarloscr1s/pca-cereales-estudiantes)**\
   Análisis de componentes principales en dos bases (77 cereales y 2,000 estudiantes): datos faltantes, escala, atípicos con Mahalanobis y pruebas de Bartlett y KMO. En cereales, 4 componentes explican el 80.7% de la varianza. · `R` `psych`
 
 - **[Tres algoritmos para simular la distribución Poisson](https://github.com/cuarloscr1s/simulacion-poisson)**\
   Comparación de transformada inversa, método recursivo y método por proceso, validados con pruebas χ² y medidos con microbenchmark: el recursivo fue el más rápido, sobre todo con λ grande. · `R` `microbenchmark`
-
-- **[Regresión: precipitación en Los Ángeles](https://github.com/cuarloscr1s/regresion-precipitacion-la)**\
-  Modelo para log(precipitación): quité predictores colineales y llegué a un modelo de cuatro variables. · `R`
 
 ## Contacto
 
