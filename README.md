@@ -27,7 +27,7 @@ Busco mi primer puesto como **analista de datos jr. o becario en ciencia de dato
   Modelo SARIMA para la tasa de desempleo mensual (1990–2019): identificación con ACF, PACF y periodograma, diagnóstico de residuales y pronóstico de 2019 fuera de muestra frente a `auto.arima()` y ETS. · `R` `forecast`
 
 - **[PCA: cereales y estudiantes](https://github.com/cuarloscr1s/pca-cereales-estudiantes)**\
-  Análisis de componentes principales en dos bases (77 cereales y 2,000 estudiantes): datos faltantes, escala, atípicos con Mahalanobis y pruebas de Bartlett y KMO. En cereales, 4 componentes explican el 80.7% de la varianza. · `R` `psych`
+  Análisis de componentes principales en dos bases (77 cereales y 2,000 estudiantes): datos faltantes, escala, atípicos con Mahalanobis y pruebas de Bartlett y KMO. En cereales, 4 componentes explican el 80.7% de la varianza. Proyecto en equipo. · `R` `psych`
 
 - **[Tres algoritmos para simular la distribución Poisson](https://github.com/cuarloscr1s/simulacion-poisson)**\
   Comparación de transformada inversa, método recursivo y método por proceso, validados con pruebas χ² y medidos con microbenchmark: el recursivo fue el más rápido, sobre todo con λ grande. · `R` `microbenchmark`
