@@ -11,7 +11,7 @@ Busco mi primer puesto como **analista de datos jr. o becario en ciencia de dato
 - **Modelación estadística:** regresión lineal (selección de variables, multicolinealidad), análisis de supervivencia paramétrico, series de tiempo y análisis multivariado.
 - **Simulación:** Monte Carlo, aceptación-rechazo, simulación de procesos estocásticos (modelo CIR) y validación con pruebas de bondad de ajuste.
 - **Reportes reproducibles:** R Markdown + LaTeX, con gráficas en ggplot2.
-- **Explicar lo técnico con claridad:** doy clases particulares de matemáticas desde 2020, de primaria a universidad, a grupos de 1 a 70 personas.
+- **Explicar lo técnico con claridad:** doy clases particulares de matemáticas desde 2020, de primaria a universidad.
 
 ## Herramientas
 
